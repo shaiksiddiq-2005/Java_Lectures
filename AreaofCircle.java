@@ -1,0 +1,18 @@
+import java.util.Scanner;
+public class AreaofCircle{
+    public static void main(String[] args){
+
+        double radius, area;
+
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the radius of the circle:");
+        radius = sc.nextDouble();
+
+        area = 3.14 * radius * radius;
+        System.out.println("The Area of the circle is:" + area);
+
+        sc.close();
+        
+
+    }
+}

@@ -50,8 +50,9 @@ public class LinerSearch{
         for(int i =0; i<arr.length; i++)
             {
                 if(arr[i] == targetValue){
-                   System.out.println("Target value is found in the array");
+                   System.out.println("Target value is found in the array, at index: "+i);
                    Found = true;
+                   break; // This will break the loop if the target value is found in the array.
                 }
         }
 

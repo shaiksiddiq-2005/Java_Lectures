@@ -9,7 +9,7 @@ public class ReverseofNumber {
 
         int reverse = 0;
 
-        while (num>0){
+        while (num> 0){
             int lastNum = num%10;
             reverse = reverse*10 + lastNum;
 

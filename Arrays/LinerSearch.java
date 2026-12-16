@@ -47,6 +47,16 @@ public class LinerSearch{
         System.out.print("Enter the target value tosearch in the array: ");
         int targetValue = sc.nextInt();
 
+        linersearch(targetValue, arr, Found);
+            
+
+        sc.close();
+        
+    }
+
+    static void linersearch(int targetValue, int[] arr, boolean Found){
+
+        System.out.println(" Function activated!!!!");
         for(int i =0; i<arr.length; i++)
             {
                 if(arr[i] == targetValue){
@@ -59,9 +69,6 @@ public class LinerSearch{
         if(Found == false){
             System.out.println("Target value was not found in the arrayyyy");
         }
-            
 
-        sc.close();
-        
     }
 }
